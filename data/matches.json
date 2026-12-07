@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T21:12:15Z",
+  "generatedAt": "2026-12-07T09:41:31Z",
   "areas": [
     {
       "key": "england",
@@ -15,6 +15,330 @@
     "youtube"
   ],
   "matches": [
+    {
+      "area": "ucl",
+      "league": "歐聯",
+      "date": "2026-12-08",
+      "kickoff": "2026-12-09T02:45:00+08:00",
+      "home": "Viking",
+      "away": "Feyenoord",
+      "homeZh": null,
+      "awayZh": null,
+      "titleZh": null,
+      "videoId": null,
+      "nowtvUrl": null,
+      "durationSeconds": null,
+      "publishedAt": null,
+      "youtube": [],
+      "upcoming": true,
+      "id": "schedule-38"
+    },
+    {
+      "area": "ucl",
+      "league": "歐聯",
+      "date": "2026-12-08",
+      "kickoff": "2026-12-09T02:45:00+08:00",
+      "home": "Villarreal",
+      "away": "Sabah",
+      "homeZh": null,
+      "awayZh": null,
+      "titleZh": null,
+      "videoId": null,
+      "nowtvUrl": null,
+      "durationSeconds": null,
+      "publishedAt": null,
+      "youtube": [],
+      "upcoming": true,
+      "id": "schedule-39"
+    },
+    {
+      "area": "ucl",
+      "league": "歐聯",
+      "date": "2026-12-08",
+      "kickoff": "2026-12-09T04:00:00+08:00",
+      "home": "AEK Athens",
+      "away": "Galatasaray",
+      "homeZh": null,
+      "awayZh": null,
+      "titleZh": null,
+      "videoId": null,
+      "nowtvUrl": null,
+      "durationSeconds": null,
+      "publishedAt": null,
+      "youtube": [],
+      "upcoming": true,
+      "id": "schedule-40"
+    },
+    {
+      "area": "ucl",
+      "league": "歐聯",
+      "date": "2026-12-08",
+      "kickoff": "2026-12-09T04:00:00+08:00",
+      "home": "Aston Villa",
+      "away": "Paris Saint-Germain",
+      "homeZh": null,
+      "awayZh": null,
+      "titleZh": null,
+      "videoId": null,
+      "nowtvUrl": null,
+      "durationSeconds": null,
+      "publishedAt": null,
+      "youtube": [],
+      "upcoming": true,
+      "id": "schedule-42"
+    },
+    {
+      "area": "ucl",
+      "league": "歐聯",
+      "date": "2026-12-08",
+      "kickoff": "2026-12-09T04:00:00+08:00",
+      "home": "Manchester United",
+      "away": "RB Leipzig",
+      "homeZh": null,
+      "awayZh": null,
+      "titleZh": null,
+      "videoId": null,
+      "nowtvUrl": null,
+      "durationSeconds": null,
+      "publishedAt": null,
+      "youtube": [],
+      "upcoming": true,
+      "id": "schedule-45"
+    },
+    {
+      "area": "ucl",
+      "league": "歐聯",
+      "date": "2026-12-08",
+      "kickoff": "2026-12-09T05:00:00+08:00",
+      "home": "Barcelona",
+      "away": "Manchester City",
+      "homeZh": null,
+      "awayZh": null,
+      "titleZh": null,
+      "videoId": null,
+      "nowtvUrl": null,
+      "durationSeconds": null,
+      "publishedAt": null,
+      "youtube": [],
+      "upcoming": true,
+      "id": "schedule-43"
+    },
+    {
+      "area": "ucl",
+      "league": "歐聯",
+      "date": "2026-12-08",
+      "kickoff": "2026-12-09T05:00:00+08:00",
+      "home": "Bayern Munich",
+      "away": "Slavia Prague",
+      "homeZh": null,
+      "awayZh": null,
+      "titleZh": null,
+      "videoId": null,
+      "nowtvUrl": null,
+      "durationSeconds": null,
+      "publishedAt": null,
+      "youtube": [],
+      "upcoming": true,
+      "id": "schedule-44"
+    },
+    {
+      "area": "ucl",
+      "league": "歐聯",
+      "date": "2026-12-08",
+      "kickoff": "2026-12-09T05:00:00+08:00",
+      "home": "Napoli",
+      "away": "Club Brugge",
+      "homeZh": null,
+      "awayZh": null,
+      "titleZh": null,
+      "videoId": null,
+      "nowtvUrl": null,
+      "durationSeconds": null,
+      "publishedAt": null,
+      "youtube": [],
+      "upcoming": true,
+      "id": "schedule-46"
+    },
+    {
+      "area": "ucl",
+      "league": "歐聯",
+      "date": "2026-12-08",
+      "kickoff": "2026-12-09T05:00:00+08:00",
+      "home": "Roma",
+      "away": "Sporting CP",
+      "homeZh": null,
+      "awayZh": null,
+      "titleZh": null,
+      "videoId": null,
+      "nowtvUrl": null,
+      "durationSeconds": null,
+      "publishedAt": null,
+      "youtube": [],
+      "upcoming": true,
+      "id": "schedule-41"
+    },
+    {
+      "area": "ucl",
+      "league": "歐聯",
+      "date": "2026-12-09",
+      "kickoff": "2026-12-10T02:45:00+08:00",
+      "home": "Real Betis",
+      "away": "Como",
+      "homeZh": null,
+      "awayZh": null,
+      "titleZh": null,
+      "videoId": null,
+      "nowtvUrl": null,
+      "durationSeconds": null,
+      "publishedAt": null,
+      "youtube": [],
+      "upcoming": true,
+      "id": "schedule-47"
+    },
+    {
+      "area": "ucl",
+      "league": "歐聯",
+      "date": "2026-12-09",
+      "kickoff": "2026-12-10T02:45:00+08:00",
+      "home": "Slovan Bratislava",
+      "away": "Shakhtar Donetsk",
+      "homeZh": null,
+      "awayZh": null,
+      "titleZh": null,
+      "videoId": null,
+      "nowtvUrl": null,
+      "durationSeconds": null,
+      "publishedAt": null,
+      "youtube": [],
+      "upcoming": true,
+      "id": "schedule-48"
+    },
+    {
+      "area": "ucl",
+      "league": "歐聯",
+      "date": "2026-12-09",
+      "kickoff": "2026-12-10T04:00:00+08:00",
+      "home": "Arsenal",
+      "away": "Real Madrid",
+      "homeZh": null,
+      "awayZh": null,
+      "titleZh": null,
+      "videoId": null,
+      "nowtvUrl": null,
+      "durationSeconds": null,
+      "publishedAt": null,
+      "youtube": [],
+      "upcoming": true,
+      "id": "schedule-49"
+    },
+    {
+      "area": "ucl",
+      "league": "歐聯",
+      "date": "2026-12-09",
+      "kickoff": "2026-12-10T04:00:00+08:00",
+      "home": "Liverpool",
+      "away": "Porto",
+      "homeZh": null,
+      "awayZh": null,
+      "titleZh": null,
+      "videoId": null,
+      "nowtvUrl": null,
+      "durationSeconds": null,
+      "publishedAt": null,
+      "youtube": [],
+      "upcoming": true,
+      "id": "schedule-52"
+    },
+    {
+      "area": "ucl",
+      "league": "歐聯",
+      "date": "2026-12-09",
+      "kickoff": "2026-12-10T05:00:00+08:00",
+      "home": "Borussia Dortmund",
+      "away": "Inter Milan",
+      "homeZh": null,
+      "awayZh": null,
+      "titleZh": null,
+      "videoId": null,
+      "nowtvUrl": null,
+      "durationSeconds": null,
+      "publishedAt": null,
+      "youtube": [],
+      "upcoming": true,
+      "id": "schedule-50"
+    },
+    {
+      "area": "ucl",
+      "league": "歐聯",
+      "date": "2026-12-09",
+      "kickoff": "2026-12-10T05:00:00+08:00",
+      "home": "LASK",
+      "away": "Fenerbahçe",
+      "homeZh": null,
+      "awayZh": null,
+      "titleZh": null,
+      "videoId": null,
+      "nowtvUrl": null,
+      "durationSeconds": null,
+      "publishedAt": null,
+      "youtube": [],
+      "upcoming": true,
+      "id": "schedule-51"
+    },
+    {
+      "area": "ucl",
+      "league": "歐聯",
+      "date": "2026-12-09",
+      "kickoff": "2026-12-10T05:00:00+08:00",
+      "home": "Lens",
+      "away": "Bodø/Glimt",
+      "homeZh": null,
+      "awayZh": null,
+      "titleZh": null,
+      "videoId": null,
+      "nowtvUrl": null,
+      "durationSeconds": null,
+      "publishedAt": null,
+      "youtube": [],
+      "upcoming": true,
+      "id": "schedule-54"
+    },
+    {
+      "area": "ucl",
+      "league": "歐聯",
+      "date": "2026-12-09",
+      "kickoff": "2026-12-10T05:00:00+08:00",
+      "home": "PSV Eindhoven",
+      "away": "Atlético Madrid",
+      "homeZh": null,
+      "awayZh": null,
+      "titleZh": null,
+      "videoId": null,
+      "nowtvUrl": null,
+      "durationSeconds": null,
+      "publishedAt": null,
+      "youtube": [],
+      "upcoming": true,
+      "id": "schedule-53"
+    },
+    {
+      "area": "ucl",
+      "league": "歐聯",
+      "date": "2026-12-09",
+      "kickoff": "2026-12-10T05:00:00+08:00",
+      "home": "VfB Stuttgart",
+      "away": "Lille",
+      "homeZh": null,
+      "awayZh": null,
+      "titleZh": null,
+      "videoId": null,
+      "nowtvUrl": null,
+      "durationSeconds": null,
+      "publishedAt": null,
+      "youtube": [],
+      "upcoming": true,
+      "id": "schedule-55"
+    },
     {
       "area": "england",
       "league": "英超",
@@ -196,6 +520,78 @@
       "id": "schedule-24"
     },
     {
+      "area": "carabao-cup",
+      "league": "聯賽盃",
+      "date": "2026-12-15",
+      "kickoff": "2026-12-16T04:00:00+08:00",
+      "home": "Manchester City",
+      "away": "Bradford City",
+      "homeZh": null,
+      "awayZh": null,
+      "titleZh": null,
+      "videoId": null,
+      "nowtvUrl": null,
+      "durationSeconds": null,
+      "publishedAt": null,
+      "youtube": [],
+      "upcoming": true,
+      "id": "schedule-34"
+    },
+    {
+      "area": "carabao-cup",
+      "league": "聯賽盃",
+      "date": "2026-12-16",
+      "kickoff": "2026-12-17T03:30:00+08:00",
+      "home": "Crystal Palace",
+      "away": "Sunderland",
+      "homeZh": null,
+      "awayZh": null,
+      "titleZh": null,
+      "videoId": null,
+      "nowtvUrl": null,
+      "durationSeconds": null,
+      "publishedAt": null,
+      "youtube": [],
+      "upcoming": true,
+      "id": "schedule-35"
+    },
+    {
+      "area": "carabao-cup",
+      "league": "聯賽盃",
+      "date": "2026-12-16",
+      "kickoff": "2026-12-17T04:00:00+08:00",
+      "home": "Liverpool",
+      "away": "Bournemouth",
+      "homeZh": null,
+      "awayZh": null,
+      "titleZh": null,
+      "videoId": null,
+      "nowtvUrl": null,
+      "durationSeconds": null,
+      "publishedAt": null,
+      "youtube": [],
+      "upcoming": true,
+      "id": "schedule-36"
+    },
+    {
+      "area": "carabao-cup",
+      "league": "聯賽盃",
+      "date": "2026-12-17",
+      "kickoff": "2026-12-18T04:00:00+08:00",
+      "home": "Fleetwood Town",
+      "away": "Everton",
+      "homeZh": null,
+      "awayZh": null,
+      "titleZh": null,
+      "videoId": null,
+      "nowtvUrl": null,
+      "durationSeconds": null,
+      "publishedAt": null,
+      "youtube": [],
+      "upcoming": true,
+      "id": "schedule-37"
+    },
+    {
       "area": "england",
       "league": "英超",
       "date": "2026-12-07",
@@ -282,6 +678,13 @@
           "durationSeconds": 671.0
         },
         {
+          "id": "sr6WBgan4-c",
+          "title": "EVERTON v FULHAM | Premier League highlights",
+          "titleHidden": false,
+          "channel": "Everton Football Club",
+          "durationSeconds": 144.0
+        },
+        {
           "id": "lU8EGB6mPNk",
           "title": null,
           "titleHidden": true,
@@ -355,18 +758,18 @@
           "durationSeconds": 528.0
         },
         {
+          "id": "-46bD_-3Sk8",
+          "title": "EXTENDED HIGHLIGHTS | Nottingham Forest v Brighton | Premier League",
+          "titleHidden": false,
+          "channel": "Official Brighton & Hove Albion FC",
+          "durationSeconds": 479.0
+        },
+        {
           "id": "pHBbYX_jGIM",
           "title": "HIGHLIGHTS | Nottingham Forest v Brighton | Premier League",
           "titleHidden": false,
           "channel": "Official Brighton & Hove Albion FC",
           "durationSeconds": 119.0
-        },
-        {
-          "id": "4pm0EMdKdeQ",
-          "title": null,
-          "titleHidden": true,
-          "channel": "Telemundo Deportes",
-          "durationSeconds": 887.0
         }
       ],
       "id": "nowtv-202611092179637-4",
@@ -393,20 +796,6 @@
           "titleHidden": false,
           "channel": "NBC Sports",
           "durationSeconds": 771.0
-        },
-        {
-          "id": "DwWtaka_VCA",
-          "title": null,
-          "titleHidden": true,
-          "channel": "NBC Sports",
-          "durationSeconds": 85.0
-        },
-        {
-          "id": "6BpJblVsWUY",
-          "title": null,
-          "titleHidden": true,
-          "channel": "Telemundo Deportes",
-          "durationSeconds": 905.0
         }
       ],
       "id": "nowtv-202611172181771-5",
@@ -414,14 +803,14 @@
       "kickoff": "2026-12-05T23:00:00+08:00"
     },
     {
-      "id": "cup-fa-cup-5",
+      "id": "cup-fa-cup-4",
       "cup": "fa-cup",
       "area": null,
       "league": "足總盃",
       "date": "2026-12-06",
       "kickoff": null,
-      "home": "Fylde",
-      "away": "Luton Town",
+      "home": "Crewe Alexandra",
+      "away": "Plymouth Argyle",
       "homeZh": null,
       "awayZh": null,
       "titleZh": null,
@@ -431,11 +820,11 @@
       "publishedAt": null,
       "youtube": [
         {
-          "id": "TfMOpZb22ig",
-          "title": null,
-          "titleHidden": true,
+          "id": "4BzhHlbPtQ8",
+          "title": "Crewe Alexandra v Plymouth Argyle | Key Moments | Emirates FA Cup 2026-27",
+          "titleHidden": false,
           "channel": "The Emirates FA Cup",
-          "durationSeconds": 196.0
+          "durationSeconds": 197.0
         }
       ],
       "upcoming": false
@@ -460,13 +849,6 @@
           "titleHidden": false,
           "channel": "NBC Sports",
           "durationSeconds": 499.0
-        },
-        {
-          "id": "8nYPiFPuWGE",
-          "title": null,
-          "titleHidden": true,
-          "channel": "Telemundo Deportes",
-          "durationSeconds": 859.0
         },
         {
           "id": "ggk9624YEH8",
@@ -575,18 +957,18 @@
           "durationSeconds": 813.0
         },
         {
-          "id": "DD9hVZRmcWo",
-          "title": "Chelsea vs Liverpool Extended Highlights | Premier League 2026/27",
-          "titleHidden": false,
-          "channel": "Nexus Football",
-          "durationSeconds": 319.0
+          "id": "gBRTT5sS7H4",
+          "title": null,
+          "titleHidden": true,
+          "channel": "Liverpool FC",
+          "durationSeconds": 1793.0
         },
         {
-          "id": "p6cuSBOpSCg",
-          "title": "Highlights - Chelsea vs. Liverpool | Premier League 26/27",
-          "titleHidden": false,
-          "channel": "Vidio Sports",
-          "durationSeconds": 107.0
+          "id": "fko0sPUjftc",
+          "title": null,
+          "titleHidden": true,
+          "channel": "Telemundo Deportes",
+          "durationSeconds": 905.0
         }
       ],
       "id": "nowtv-202611172181766-9",
@@ -595,6 +977,33 @@
     },
     {
       "id": "cup-fa-cup-0",
+      "cup": "fa-cup",
+      "area": null,
+      "league": "足總盃",
+      "date": "2026-12-05",
+      "kickoff": null,
+      "home": "York City",
+      "away": "Carlisle United",
+      "homeZh": null,
+      "awayZh": null,
+      "titleZh": null,
+      "videoId": null,
+      "nowtvUrl": null,
+      "durationSeconds": null,
+      "publishedAt": null,
+      "youtube": [
+        {
+          "id": "ivPbZsYxNqY",
+          "title": null,
+          "titleHidden": true,
+          "channel": "The Emirates FA Cup",
+          "durationSeconds": 196.0
+        }
+      ],
+      "upcoming": false
+    },
+    {
+      "id": "cup-fa-cup-1",
       "cup": "fa-cup",
       "area": null,
       "league": "足總盃",
@@ -621,7 +1030,7 @@
       "upcoming": false
     },
     {
-      "id": "cup-fa-cup-1",
+      "id": "cup-fa-cup-2",
       "cup": "fa-cup",
       "area": null,
       "league": "足總盃",
@@ -643,33 +1052,6 @@
           "titleHidden": true,
           "channel": "The Emirates FA Cup",
           "durationSeconds": 197.0
-        }
-      ],
-      "upcoming": false
-    },
-    {
-      "id": "cup-fa-cup-2",
-      "cup": "fa-cup",
-      "area": null,
-      "league": "足總盃",
-      "date": "2026-12-05",
-      "kickoff": null,
-      "home": "Shrewsbury Town",
-      "away": "Burton Albion",
-      "homeZh": null,
-      "awayZh": null,
-      "titleZh": null,
-      "videoId": null,
-      "nowtvUrl": null,
-      "durationSeconds": null,
-      "publishedAt": null,
-      "youtube": [
-        {
-          "id": "Neqgw4kYQvg",
-          "title": null,
-          "titleHidden": true,
-          "channel": "The Emirates FA Cup",
-          "durationSeconds": 110.0
         }
       ],
       "upcoming": false
@@ -702,14 +1084,14 @@
       "upcoming": false
     },
     {
-      "id": "cup-fa-cup-4",
+      "id": "cup-fa-cup-5",
       "cup": "fa-cup",
       "area": null,
       "league": "足總盃",
       "date": "2026-12-05",
       "kickoff": null,
-      "home": "York City",
-      "away": "Carlisle United",
+      "home": "Grimsby Town",
+      "away": "Oldham Athletic",
       "homeZh": null,
       "awayZh": null,
       "titleZh": null,
@@ -719,11 +1101,11 @@
       "publishedAt": null,
       "youtube": [
         {
-          "id": "ivPbZsYxNqY",
+          "id": "IE5wcPRUlOU",
           "title": null,
           "titleHidden": true,
           "channel": "The Emirates FA Cup",
-          "durationSeconds": 196.0
+          "durationSeconds": 112.0
         }
       ],
       "upcoming": false
@@ -746,22 +1128,8 @@
           "id": "k2dNbCMxoaY",
           "title": null,
           "titleHidden": true,
-          "channel": null,
+          "channel": "Top Cee",
           "durationSeconds": 121.0
-        },
-        {
-          "id": "KRQGx1_A1m8",
-          "title": null,
-          "titleHidden": true,
-          "channel": null,
-          "durationSeconds": 102.0
-        },
-        {
-          "id": "q6Ev3jtVh8U",
-          "title": null,
-          "titleHidden": true,
-          "channel": "talkSPORT",
-          "durationSeconds": 966.0
         }
       ],
       "id": "nowtv-202612042186528-10",
@@ -833,13 +1201,6 @@
           "titleHidden": true,
           "channel": "CBS Sports Golazo",
           "durationSeconds": 1231.0
-        },
-        {
-          "id": "b-v0LSXa6vA",
-          "title": "Sporting vs Manchester United Highlights | UEFA Champions League 2026/27",
-          "titleHidden": false,
-          "channel": "Nexus Football",
-          "durationSeconds": 241.0
         }
       ],
       "id": "nowtv-202611092179657-12",
@@ -860,25 +1221,25 @@
       "publishedAt": "2026-11-26T00:00:00+08:00",
       "youtube": [
         {
-          "id": "q59xYJlUmmU",
-          "title": "PSG vs Roma Highlights | UEFA Champions League 2026/27",
-          "titleHidden": false,
-          "channel": null,
-          "durationSeconds": 339.0
-        },
-        {
-          "id": "COBVl_cmWBs",
-          "title": null,
-          "titleHidden": true,
-          "channel": null,
-          "durationSeconds": 1520.0
-        },
-        {
           "id": "drhloSGnTXg",
           "title": null,
           "titleHidden": true,
-          "channel": null,
+          "channel": "CBS Sports Golazo",
           "durationSeconds": 500.0
+        },
+        {
+          "id": "MSbMFKx1kkE",
+          "title": null,
+          "titleHidden": true,
+          "channel": "CBS Sports Golazo",
+          "durationSeconds": 1073.0
+        },
+        {
+          "id": "q59xYJlUmmU",
+          "title": "PSG vs Roma Highlights | UEFA Champions League 2026/27",
+          "titleHidden": false,
+          "channel": "Nexus Football",
+          "durationSeconds": 339.0
         }
       ],
       "id": "nowtv-202611092179658-13",
@@ -913,11 +1274,11 @@
           "durationSeconds": 267.0
         },
         {
-          "id": "Ciw0Ud4rj80",
-          "title": "Lille vs Bayern Munich - UEFA Champions League - Round 5 (2026-27) Highlights",
-          "titleHidden": false,
-          "channel": "Anything Possible",
-          "durationSeconds": 483.0
+          "id": "tJeXOAPT-9g",
+          "title": null,
+          "titleHidden": true,
+          "channel": "BOLAGO",
+          "durationSeconds": 1504.0
         }
       ],
       "id": "nowtv-202611092179655-14",
@@ -1048,11 +1409,11 @@
           "durationSeconds": 491.0
         },
         {
-          "id": "pEKQEmT7zKA",
-          "title": "Slavia Prague vs Villarreal | UEFA Champions League 2026/27 Match Highlights | FC 27",
-          "titleHidden": false,
-          "channel": "Fifa Live",
-          "durationSeconds": 893.0
+          "id": "FongLu8v9f4",
+          "title": null,
+          "titleHidden": true,
+          "channel": "Match Day Simulation FC",
+          "durationSeconds": 1396.0
         }
       ],
       "id": "nowtv-202611092179653-18",
@@ -1269,19 +1630,12 @@
           "titleHidden": true,
           "channel": "CBS Sports Golazo",
           "durationSeconds": 525.0
-        },
-        {
-          "id": "XwZmyMvOtyw",
-          "title": null,
-          "titleHidden": true,
-          "channel": "Liverpool FC",
-          "durationSeconds": 862.0
         }
       ],
       "upcoming": false
     },
     {
-      "id": "cup-carabao-cup-28",
+      "id": "cup-carabao-cup-25",
       "cup": "carabao-cup",
       "area": null,
       "league": "聯賽盃",
@@ -1308,13 +1662,13 @@
       "upcoming": false
     },
     {
-      "id": "cup-carabao-cup-24",
+      "id": "cup-carabao-cup-23",
       "cup": "carabao-cup",
       "area": null,
       "league": "聯賽盃",
       "date": "2026-09-16",
       "kickoff": null,
-      "home": "Man United",
+      "home": "Manchester United",
       "away": "Brighton",
       "homeZh": null,
       "awayZh": null,
@@ -1342,7 +1696,7 @@
       "upcoming": false
     },
     {
-      "id": "cup-carabao-cup-27",
+      "id": "cup-carabao-cup-28",
       "cup": "carabao-cup",
       "area": null,
       "league": "聯賽盃",
@@ -1369,7 +1723,7 @@
       "upcoming": false
     },
     {
-      "id": "cup-carabao-cup-25",
+      "id": "cup-carabao-cup-24",
       "cup": "carabao-cup",
       "area": null,
       "league": "聯賽盃",
@@ -1403,14 +1757,14 @@
       "upcoming": false
     },
     {
-      "id": "cup-carabao-cup-29",
+      "id": "cup-carabao-cup-27",
       "cup": "carabao-cup",
       "area": null,
       "league": "聯賽盃",
-      "date": "2026-03-22",
+      "date": "2026-01-14",
       "kickoff": null,
-      "home": "Arsenal",
-      "away": "Manchester City",
+      "home": "Chelsea",
+      "away": "Arsenal",
       "homeZh": null,
       "awayZh": null,
       "titleZh": null,
@@ -1420,7 +1774,7 @@
       "publishedAt": null,
       "youtube": [
         {
-          "id": "aq8vxvFl7Mc",
+          "id": "FNkuMxk_3Zw",
           "title": null,
           "titleHidden": true,
           "channel": "CBS Sports Golazo",
