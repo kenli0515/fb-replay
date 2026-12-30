@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T20:43:05Z",
+  "generatedAt": "2026-12-30T07:48:03Z",
   "areas": [
     {
       "key": "england",
@@ -486,6 +486,98 @@
     {
       "area": "england",
       "league": "英超",
+      "date": "2026-12-30",
+      "home": "Hull City",
+      "away": "Leeds United",
+      "homeZh": "Hull City",
+      "awayZh": "Leeds United",
+      "titleZh": "【英超】侯城VS列斯聯",
+      "videoId": "202612072186968",
+      "nowtvUrl": "https://sports.now.com/home/video#tvVideoId=202612072186968&type=england",
+      "durationSeconds": 180,
+      "publishedAt": "2026-12-30T00:00:00+08:00",
+      "youtube": [
+        {
+          "id": "bGn0QqwYMbY",
+          "title": "Hull City v. Leeds United | PREMIER LEAGUE HIGHLIGHTS | 12/29/2026",
+          "titleHidden": false,
+          "channel": "NBC Sports",
+          "durationSeconds": 571.0
+        }
+      ],
+      "id": "nowtv-202612072186968-0",
+      "upcoming": false,
+      "kickoff": "2026-12-30T03:30:00+08:00"
+    },
+    {
+      "area": "england",
+      "league": "英超",
+      "date": "2026-12-30",
+      "home": "Everton",
+      "away": "Manchester City",
+      "homeZh": "Everton",
+      "awayZh": "Manchester City",
+      "titleZh": "【英超】愛華頓VS曼城",
+      "videoId": "202612072186969",
+      "nowtvUrl": "https://sports.now.com/home/video#tvVideoId=202612072186969&type=england",
+      "durationSeconds": 180,
+      "publishedAt": "2026-12-30T00:00:00+08:00",
+      "youtube": [
+        {
+          "id": "j3527Ql4riA",
+          "title": "Everton v. Manchester City | PREMIER LEAGUE HIGHLIGHTS | 12/29/2026",
+          "titleHidden": false,
+          "channel": "NBC Sports",
+          "durationSeconds": 539.0
+        },
+        {
+          "id": "lcSZO1QaA3o",
+          "title": "EVERTON v MAN CITY | Premier League highlights",
+          "titleHidden": false,
+          "channel": "Everton Football Club",
+          "durationSeconds": 153.0
+        }
+      ],
+      "id": "nowtv-202612072186969-1",
+      "upcoming": false,
+      "kickoff": "2026-12-30T04:15:00+08:00"
+    },
+    {
+      "area": "england",
+      "league": "英超",
+      "date": "2026-12-30",
+      "home": "Tottenham Hotspur",
+      "away": "Brighton & Hove Albion",
+      "homeZh": "Tottenham Hotspur",
+      "awayZh": "Brighton & Hove Albion",
+      "titleZh": "【英超】熱刺VS白禮頓",
+      "videoId": "202612072186967",
+      "nowtvUrl": "https://sports.now.com/home/video#tvVideoId=202612072186967&type=england",
+      "durationSeconds": 180,
+      "publishedAt": "2026-12-30T00:00:00+08:00",
+      "youtube": [
+        {
+          "id": "uiva-z0L_Jo",
+          "title": "Tottenham Hotspur v. Brighton | PREMIER LEAGUE HIGHLIGHTS | 12/29/2026",
+          "titleHidden": false,
+          "channel": "NBC Sports",
+          "durationSeconds": 631.0
+        },
+        {
+          "id": "jNeowACTZmE",
+          "title": "HIGHLIGHTS | Tottenham v Albion | Premier League",
+          "titleHidden": false,
+          "channel": "Official Brighton & Hove Albion FC",
+          "durationSeconds": 132.0
+        }
+      ],
+      "id": "nowtv-202612072186967-2",
+      "upcoming": false,
+      "kickoff": "2026-12-30T03:30:00+08:00"
+    },
+    {
+      "area": "england",
+      "league": "英超",
       "date": "2026-12-28",
       "home": "Crystal Palace",
       "away": "Arsenal",
@@ -505,6 +597,13 @@
           "durationSeconds": 487.0
         },
         {
+          "id": "SMeIsZXRgaU",
+          "title": null,
+          "titleHidden": true,
+          "channel": "fotbal Tefo",
+          "durationSeconds": 638.0
+        },
+        {
           "id": "PvNT2nFIG5g",
           "title": null,
           "titleHidden": true,
@@ -512,7 +611,7 @@
           "durationSeconds": 887.0
         }
       ],
-      "id": "nowtv-202612072186964-0",
+      "id": "nowtv-202612072186964-3",
       "upcoming": false,
       "kickoff": "2026-12-28T03:00:00+08:00"
     },
@@ -545,14 +644,14 @@
           "durationSeconds": 577.0
         },
         {
-          "id": "y26GwGGuIFI",
+          "id": "7u4UyTyeYjM",
           "title": null,
           "titleHidden": true,
-          "channel": "Telemundo Deportes",
-          "durationSeconds": 888.0
+          "channel": "fotbal Tefo",
+          "durationSeconds": 661.0
         }
       ],
-      "id": "nowtv-202612072186963-1",
+      "id": "nowtv-202612072186963-4",
       "upcoming": false,
       "kickoff": "2026-12-28T00:30:00+08:00"
     },
@@ -592,7 +691,7 @@
           "durationSeconds": 907.0
         }
       ],
-      "id": "nowtv-202612072186962-2",
+      "id": "nowtv-202612072186962-5",
       "upcoming": false,
       "kickoff": "2026-12-27T22:00:00+08:00"
     },
@@ -625,7 +724,7 @@
           "durationSeconds": 904.0
         }
       ],
-      "id": "nowtv-202612012185233-3",
+      "id": "nowtv-202612012185233-6",
       "upcoming": false,
       "kickoff": "2026-12-27T04:00:00+08:00"
     },
@@ -665,7 +764,7 @@
           "durationSeconds": 561.0
         }
       ],
-      "id": "nowtv-202612012185232-4",
+      "id": "nowtv-202612012185232-7",
       "upcoming": false,
       "kickoff": "2026-12-27T01:30:00+08:00"
     },
@@ -698,14 +797,14 @@
           "durationSeconds": 98.0
         },
         {
-          "id": "MkRLTuFfOL4",
-          "title": null,
-          "titleHidden": true,
-          "channel": "NBC Sports",
-          "durationSeconds": 82.0
+          "id": "i7amzksAMnU",
+          "title": "Everton F.C. v. Sunderland A.F.C. | PREMIER LEAGUE HIGHLIGHTS | 12/26/26 | USA Sports",
+          "titleHidden": false,
+          "channel": "USA Sports",
+          "durationSeconds": 1092.0
         }
       ],
-      "id": "nowtv-202612012185231-5",
+      "id": "nowtv-202612012185231-8",
       "upcoming": false,
       "kickoff": "2026-12-26T23:00:00+08:00"
     },
@@ -745,7 +844,7 @@
           "durationSeconds": 125.0
         }
       ],
-      "id": "nowtv-202612012185229-6",
+      "id": "nowtv-202612012185229-9",
       "upcoming": false,
       "kickoff": "2026-12-26T23:00:00+08:00"
     },
@@ -778,14 +877,14 @@
           "durationSeconds": 898.0
         },
         {
-          "id": "uRDxSX3V6GI",
-          "title": null,
-          "titleHidden": true,
-          "channel": "Alex Griffin",
-          "durationSeconds": 1211.0
+          "id": "QM_l_5QUBrE",
+          "title": "IPSWICH TOWN vs BRENTFORD 🔥 | PREMIER LEAGUE SHOWDOWN | FULL MATCH & BEST HIGHLIGHTS | FIFA",
+          "titleHidden": false,
+          "channel": "RH KOILA GAMING",
+          "durationSeconds": 1332.0
         }
       ],
-      "id": "nowtv-202612012185230-7",
+      "id": "nowtv-202612012185230-10",
       "upcoming": false,
       "kickoff": "2026-12-26T23:00:00+08:00"
     },
@@ -825,174 +924,9 @@
           "durationSeconds": 540.0
         }
       ],
-      "id": "nowtv-202612012185228-8",
+      "id": "nowtv-202612012185228-11",
       "upcoming": false,
       "kickoff": "2026-12-26T23:00:00+08:00"
-    },
-    {
-      "area": "england",
-      "league": "英超",
-      "date": "2026-12-26",
-      "home": "Aston Villa",
-      "away": "Leeds United",
-      "homeZh": "Aston Villa",
-      "awayZh": "Leeds United",
-      "titleZh": "【英超】阿士東維拉VS列斯聯",
-      "videoId": "202612012185227",
-      "nowtvUrl": "https://sports.now.com/home/video#tvVideoId=202612012185227&type=england",
-      "durationSeconds": 180,
-      "publishedAt": "2026-12-26T00:00:00+08:00",
-      "youtube": [
-        {
-          "id": "UBu4InaV-7o",
-          "title": "Aston Villa v. Leeds United | PREMIER LEAGUE HIGHLIGHTS | 12/26/2026",
-          "titleHidden": false,
-          "channel": "NBC Sports",
-          "durationSeconds": 641.0
-        },
-        {
-          "id": "0RxvBgPZiMA",
-          "title": "Aston Villa F.C. v. Leeds United F.C. | PREMIER LEAGUE HIGHLIGHTS | 12/26/26 | USA Sports",
-          "titleHidden": false,
-          "channel": "USA Sports",
-          "durationSeconds": 1028.0
-        },
-        {
-          "id": "zcl_qYf-NTI",
-          "title": null,
-          "titleHidden": true,
-          "channel": "Telemundo Deportes",
-          "durationSeconds": 822.0
-        }
-      ],
-      "id": "nowtv-202612012185227-9",
-      "upcoming": false,
-      "kickoff": "2026-12-26T20:30:00+08:00"
-    },
-    {
-      "area": "england",
-      "league": "英超",
-      "date": "2026-12-22",
-      "home": "Haaland scoring",
-      "away": "every PL teams",
-      "homeZh": "Haaland scoring",
-      "awayZh": "every PL teams",
-      "titleZh": "【英超印記】賀蘭勢如破「足」咁多隊",
-      "videoId": "202612222191040",
-      "nowtvUrl": "https://sports.now.com/home/video#tvVideoId=202612222191040&type=england",
-      "durationSeconds": 180,
-      "publishedAt": "2026-12-22T00:00:00+08:00",
-      "youtube": [
-        {
-          "id": "a83lQgKVNMM",
-          "title": null,
-          "titleHidden": true,
-          "channel": "Man City",
-          "durationSeconds": 1157.0
-        },
-        {
-          "id": "WYPzeuWA6gU",
-          "title": null,
-          "titleHidden": true,
-          "channel": "Creator FC Club",
-          "durationSeconds": 10.0
-        }
-      ],
-      "id": "nowtv-202612222191040-10",
-      "upcoming": false
-    },
-    {
-      "area": "england",
-      "league": "英超",
-      "date": "2026-12-22",
-      "home": "Chelsea",
-      "away": "Aston Villa",
-      "homeZh": "Chelsea",
-      "awayZh": "Aston Villa",
-      "titleZh": "【英超】車路士VS阿士東維拉",
-      "videoId": "202612012185218",
-      "nowtvUrl": "https://sports.now.com/home/video#tvVideoId=202612012185218&type=england",
-      "durationSeconds": 180,
-      "publishedAt": "2026-12-22T00:00:00+08:00",
-      "youtube": [
-        {
-          "id": "aelJR2v5Zls",
-          "title": "Chelsea v. Aston Villa | PREMIER LEAGUE HIGHLIGHTS | 12/21/2026",
-          "titleHidden": false,
-          "channel": "NBC Sports",
-          "durationSeconds": 778.0
-        },
-        {
-          "id": "ovAYVhqJ76A",
-          "title": "Chelsea F.C. v. Aston Villa F.C.| PREMIER LEAGUE HIGHLIGHTS | 12/21/26 | USA SPORTS",
-          "titleHidden": false,
-          "channel": "USA Sports",
-          "durationSeconds": 983.0
-        },
-        {
-          "id": "gha_ZBn9Urw",
-          "title": null,
-          "titleHidden": true,
-          "channel": "fotbal Tefo",
-          "durationSeconds": 494.0
-        }
-      ],
-      "id": "nowtv-202612012185218-11",
-      "upcoming": false
-    },
-    {
-      "id": "cup-carabao-cup-26",
-      "cup": "carabao-cup",
-      "area": null,
-      "league": "聯賽盃",
-      "date": "2026-12-17",
-      "kickoff": null,
-      "home": "Fleetwood Town",
-      "away": "Everton",
-      "homeZh": null,
-      "awayZh": null,
-      "titleZh": null,
-      "videoId": null,
-      "nowtvUrl": null,
-      "durationSeconds": null,
-      "publishedAt": null,
-      "youtube": [
-        {
-          "id": "zvQj90SqrIY",
-          "title": null,
-          "titleHidden": true,
-          "channel": "CBS Sports Golazo",
-          "durationSeconds": 505.0
-        }
-      ],
-      "upcoming": false
-    },
-    {
-      "id": "cup-carabao-cup-24",
-      "cup": "carabao-cup",
-      "area": null,
-      "league": "聯賽盃",
-      "date": "2026-12-16",
-      "kickoff": null,
-      "home": "Liverpool",
-      "away": "Bournemouth",
-      "homeZh": null,
-      "awayZh": null,
-      "titleZh": null,
-      "videoId": null,
-      "nowtvUrl": null,
-      "durationSeconds": null,
-      "publishedAt": null,
-      "youtube": [
-        {
-          "id": "wjKiQ9LgVIM",
-          "title": null,
-          "titleHidden": true,
-          "channel": "CBS Sports Golazo",
-          "durationSeconds": 539.0
-        }
-      ],
-      "upcoming": false
     },
     {
       "area": "ucl",
@@ -1041,6 +975,13 @@
       "publishedAt": "2026-12-10T00:00:00+08:00",
       "youtube": [
         {
+          "id": "XtNIAxKObgI",
+          "title": "Liverpool vs Porto ⚔️ | Classic Highlights",
+          "titleHidden": false,
+          "channel": "UEFA",
+          "durationSeconds": 570.0
+        },
+        {
           "id": "raauoWTuzy8",
           "title": null,
           "titleHidden": true,
@@ -1053,13 +994,6 @@
           "titleHidden": true,
           "channel": "CBS Sports Golazo",
           "durationSeconds": 863.0
-        },
-        {
-          "id": "Ssru0DY4M6E",
-          "title": null,
-          "titleHidden": true,
-          "channel": "TUDN USA",
-          "durationSeconds": 1411.0
         }
       ],
       "id": "nowtv-202611172181821-13",
@@ -1268,11 +1202,11 @@
           "durationSeconds": 595.0
         },
         {
-          "id": "DYA1NRMOu_8",
-          "title": null,
-          "titleHidden": true,
-          "channel": "TUDN USA",
-          "durationSeconds": 902.0
+          "id": "v3yahAgJ7sQ",
+          "title": "Napoli vs. Club Brugge",
+          "titleHidden": false,
+          "channel": "Paramount Plus",
+          "durationSeconds": 5822.0
         }
       ],
       "id": "nowtv-202611172181804-19",
@@ -1402,140 +1336,25 @@
           "durationSeconds": 1093.0
         },
         {
-          "id": "QtH0a7Rd0HA",
-          "title": null,
-          "titleHidden": true,
-          "channel": "CBS Sports Golazo",
-          "durationSeconds": 600.0
+          "id": "yaDIhljle38",
+          "title": "Barcelona vs Man City Highlights | UEFA Champions League 2026/27",
+          "titleHidden": false,
+          "channel": "Nexus Football",
+          "durationSeconds": 205.0
         }
       ],
       "id": "nowtv-202611172181808-23",
       "upcoming": false
     },
     {
-      "id": "cup-carabao-cup-25",
-      "cup": "carabao-cup",
-      "area": null,
-      "league": "聯賽盃",
-      "date": "2026-10-28",
-      "kickoff": null,
-      "home": "Manchester City",
-      "away": "Brighton",
-      "homeZh": null,
-      "awayZh": null,
-      "titleZh": null,
-      "videoId": null,
-      "nowtvUrl": null,
-      "durationSeconds": null,
-      "publishedAt": null,
-      "youtube": [
-        {
-          "id": "QAXtYUn7Hdw",
-          "title": null,
-          "titleHidden": true,
-          "channel": "CBS Sports Golazo",
-          "durationSeconds": 670.0
-        }
-      ],
-      "upcoming": false
-    },
-    {
-      "id": "cup-carabao-cup-23",
-      "cup": "carabao-cup",
-      "area": null,
-      "league": "聯賽盃",
-      "date": "2026-10-27",
-      "kickoff": null,
-      "home": "Fleetwood Town",
-      "away": "Arsenal",
-      "homeZh": null,
-      "awayZh": null,
-      "titleZh": null,
-      "videoId": null,
-      "nowtvUrl": null,
-      "durationSeconds": null,
-      "publishedAt": null,
-      "youtube": [
-        {
-          "id": "NPSO4CUAlII",
-          "title": null,
-          "titleHidden": true,
-          "channel": "CBS Sports Golazo",
-          "durationSeconds": 568.0
-        }
-      ],
-      "upcoming": false
-    },
-    {
-      "id": "cup-carabao-cup-22",
-      "cup": "carabao-cup",
-      "area": null,
-      "league": "聯賽盃",
-      "date": "2026-09-16",
-      "kickoff": null,
-      "home": "Manchester United",
-      "away": "Brighton",
-      "homeZh": null,
-      "awayZh": null,
-      "titleZh": null,
-      "videoId": null,
-      "nowtvUrl": null,
-      "durationSeconds": null,
-      "publishedAt": null,
-      "youtube": [
-        {
-          "id": "nqNUeIquQJc",
-          "title": "EXTENDED HIGHLIGHTS | Man United v Brighton | Carabao Cup",
-          "titleHidden": false,
-          "channel": "Official Brighton & Hove Albion FC",
-          "durationSeconds": 622.0
-        },
-        {
-          "id": "1o6ZRPFaJvk",
-          "title": null,
-          "titleHidden": true,
-          "channel": "CBS Sports Golazo",
-          "durationSeconds": 566.0
-        }
-      ],
-      "upcoming": false
-    },
-    {
-      "id": "cup-carabao-cup-27",
-      "cup": "carabao-cup",
-      "area": null,
-      "league": "聯賽盃",
-      "date": "2026-09-16",
-      "kickoff": null,
-      "home": "Everton",
-      "away": "Wolves",
-      "homeZh": null,
-      "awayZh": null,
-      "titleZh": null,
-      "videoId": null,
-      "nowtvUrl": null,
-      "durationSeconds": null,
-      "publishedAt": null,
-      "youtube": [
-        {
-          "id": "ozH_utBAtIE",
-          "title": null,
-          "titleHidden": true,
-          "channel": "CBS Sports Golazo",
-          "durationSeconds": 508.0
-        }
-      ],
-      "upcoming": false
-    },
-    {
-      "id": "cup-fa-cup-5",
+      "id": "cup-fa-cup-0",
       "cup": "fa-cup",
       "area": null,
       "league": "足總盃",
-      "date": "2026-05-18",
+      "date": null,
       "kickoff": null,
-      "home": "Chelsea",
-      "away": "Manchester City",
+      "home": "Man City",
+      "away": "Exeter City",
       "homeZh": null,
       "awayZh": null,
       "titleZh": null,
@@ -1545,38 +1364,11 @@
       "publishedAt": null,
       "youtube": [
         {
-          "id": "zQ5x1AlImTI",
-          "title": "FULL MATCH | Chelsea v Manchester City | Final | Emirates FA Cup 2025-26",
-          "titleHidden": false,
-          "channel": "The Emirates FA Cup",
-          "durationSeconds": 5956.0
-        }
-      ],
-      "upcoming": false
-    },
-    {
-      "id": "cup-fa-cup-4",
-      "cup": "fa-cup",
-      "area": null,
-      "league": "足總盃",
-      "date": "2026-05-16",
-      "kickoff": null,
-      "home": "FA",
-      "away": "Manchester City",
-      "homeZh": null,
-      "awayZh": null,
-      "titleZh": null,
-      "videoId": null,
-      "nowtvUrl": null,
-      "durationSeconds": null,
-      "publishedAt": null,
-      "youtube": [
-        {
-          "id": "aGgWVWj0GNI",
-          "title": "FA CUP FINAL 🏆 Chelsea vs. Manchester City | FA Cup Highlights | ESPN FC",
-          "titleHidden": false,
-          "channel": "ESPN FC",
-          "durationSeconds": 1009.0
+          "id": "I1g3etLad3M",
+          "title": null,
+          "titleHidden": true,
+          "channel": "Man City",
+          "durationSeconds": 547.0
         }
       ],
       "upcoming": false
@@ -1586,7 +1378,7 @@
       "cup": "fa-cup",
       "area": null,
       "league": "足總盃",
-      "date": "2026-04-05",
+      "date": null,
       "kickoff": null,
       "home": "Southampton",
       "away": "Arsenal",
@@ -1609,11 +1401,38 @@
       "upcoming": false
     },
     {
+      "id": "cup-fa-cup-2",
+      "cup": "fa-cup",
+      "area": null,
+      "league": "足總盃",
+      "date": null,
+      "kickoff": null,
+      "home": "Liverpool",
+      "away": "Brighton and Hove Albion",
+      "homeZh": null,
+      "awayZh": null,
+      "titleZh": null,
+      "videoId": null,
+      "nowtvUrl": null,
+      "durationSeconds": null,
+      "publishedAt": null,
+      "youtube": [
+        {
+          "id": "RDLry7ST-4k",
+          "title": null,
+          "titleHidden": true,
+          "channel": "The Emirates FA Cup",
+          "durationSeconds": 379.0
+        }
+      ],
+      "upcoming": false
+    },
+    {
       "id": "cup-fa-cup-3",
       "cup": "fa-cup",
       "area": null,
       "league": "足總盃",
-      "date": "2026-04-05",
+      "date": null,
       "kickoff": null,
       "home": "Manchester City",
       "away": "Liverpool",
@@ -1643,14 +1462,14 @@
       "upcoming": false
     },
     {
-      "id": "cup-fa-cup-0",
+      "id": "cup-fa-cup-4",
       "cup": "fa-cup",
       "area": null,
       "league": "足總盃",
-      "date": "2026-01-11",
+      "date": null,
       "kickoff": null,
-      "home": "Man City",
-      "away": "Exeter City",
+      "home": "Chelsea",
+      "away": "Manchester City",
       "homeZh": null,
       "awayZh": null,
       "titleZh": null,
@@ -1660,24 +1479,31 @@
       "publishedAt": null,
       "youtube": [
         {
-          "id": "I1g3etLad3M",
+          "id": "vdwBG5mWFcs",
           "title": null,
           "titleHidden": true,
-          "channel": "Man City",
-          "durationSeconds": 547.0
+          "channel": "Chelsea Football Club",
+          "durationSeconds": 483.0
+        },
+        {
+          "id": "zQ5x1AlImTI",
+          "title": "FULL MATCH | Chelsea v Manchester City | Final | Emirates FA Cup 2025-26",
+          "titleHidden": false,
+          "channel": "The Emirates FA Cup",
+          "durationSeconds": 5956.0
         }
       ],
       "upcoming": false
     },
     {
-      "id": "cup-fa-cup-2",
+      "id": "cup-fa-cup-5",
       "cup": "fa-cup",
       "area": null,
       "league": "足總盃",
-      "date": "2026-01-11",
+      "date": null,
       "kickoff": null,
-      "home": "Macclesfield",
-      "away": "Crystal Palace",
+      "home": "Manchester City",
+      "away": "Southampton",
       "homeZh": null,
       "awayZh": null,
       "titleZh": null,
@@ -1687,11 +1513,180 @@
       "publishedAt": null,
       "youtube": [
         {
-          "id": "sjxxw-Pjp9c",
+          "id": "T0AVZIGACnY",
           "title": null,
           "titleHidden": true,
+          "channel": "Man City",
+          "durationSeconds": 557.0
+        },
+        {
+          "id": "LBQHNiFTbrE",
+          "title": "WILD Final 20 Minutes In Full 🍿 | Manchester City v Southampton | Semi-Final",
+          "titleHidden": false,
           "channel": "The Emirates FA Cup",
-          "durationSeconds": 361.0
+          "durationSeconds": 1688.0
+        }
+      ],
+      "upcoming": false
+    },
+    {
+      "id": "cup-carabao-cup-20",
+      "cup": "carabao-cup",
+      "area": null,
+      "league": "聯賽盃",
+      "date": null,
+      "kickoff": null,
+      "home": "Crystal Palace",
+      "away": "Sunderland",
+      "homeZh": null,
+      "awayZh": null,
+      "titleZh": null,
+      "videoId": null,
+      "nowtvUrl": null,
+      "durationSeconds": null,
+      "publishedAt": null,
+      "youtube": [
+        {
+          "id": "46NdENS8BRE",
+          "title": null,
+          "titleHidden": true,
+          "channel": "CBS Sports Golazo",
+          "durationSeconds": 522.0
+        }
+      ],
+      "upcoming": false
+    },
+    {
+      "id": "cup-carabao-cup-21",
+      "cup": "carabao-cup",
+      "area": null,
+      "league": "聯賽盃",
+      "date": null,
+      "kickoff": null,
+      "home": "Liverpool",
+      "away": "Bournemouth",
+      "homeZh": null,
+      "awayZh": null,
+      "titleZh": null,
+      "videoId": null,
+      "nowtvUrl": null,
+      "durationSeconds": null,
+      "publishedAt": null,
+      "youtube": [
+        {
+          "id": "wjKiQ9LgVIM",
+          "title": null,
+          "titleHidden": true,
+          "channel": "CBS Sports Golazo",
+          "durationSeconds": 539.0
+        }
+      ],
+      "upcoming": false
+    },
+    {
+      "id": "cup-carabao-cup-22",
+      "cup": "carabao-cup",
+      "area": null,
+      "league": "聯賽盃",
+      "date": null,
+      "kickoff": null,
+      "home": "Everton",
+      "away": "Wolves",
+      "homeZh": null,
+      "awayZh": null,
+      "titleZh": null,
+      "videoId": null,
+      "nowtvUrl": null,
+      "durationSeconds": null,
+      "publishedAt": null,
+      "youtube": [
+        {
+          "id": "jidtQVoDlik",
+          "title": null,
+          "titleHidden": true,
+          "channel": "Wolves",
+          "durationSeconds": 729.0
+        }
+      ],
+      "upcoming": false
+    },
+    {
+      "id": "cup-carabao-cup-23",
+      "cup": "carabao-cup",
+      "area": null,
+      "league": "聯賽盃",
+      "date": null,
+      "kickoff": null,
+      "home": "Liverpool",
+      "away": "Tottenham",
+      "homeZh": null,
+      "awayZh": null,
+      "titleZh": null,
+      "videoId": null,
+      "nowtvUrl": null,
+      "durationSeconds": null,
+      "publishedAt": null,
+      "youtube": [
+        {
+          "id": "bWOX89kHMbM",
+          "title": null,
+          "titleHidden": true,
+          "channel": "Liverpool FC",
+          "durationSeconds": 829.0
+        }
+      ],
+      "upcoming": false
+    },
+    {
+      "id": "cup-carabao-cup-24",
+      "cup": "carabao-cup",
+      "area": null,
+      "league": "聯賽盃",
+      "date": null,
+      "kickoff": null,
+      "home": "West Ham",
+      "away": "Fulham",
+      "homeZh": null,
+      "awayZh": null,
+      "titleZh": null,
+      "videoId": null,
+      "nowtvUrl": null,
+      "durationSeconds": null,
+      "publishedAt": null,
+      "youtube": [
+        {
+          "id": "ySZSP7fB8cE",
+          "title": null,
+          "titleHidden": true,
+          "channel": "West Ham United FC",
+          "durationSeconds": 640.0
+        }
+      ],
+      "upcoming": false
+    },
+    {
+      "id": "cup-carabao-cup-25",
+      "cup": "carabao-cup",
+      "area": null,
+      "league": "聯賽盃",
+      "date": null,
+      "kickoff": null,
+      "home": "Fleetwood Town",
+      "away": "Arsenal",
+      "homeZh": null,
+      "awayZh": null,
+      "titleZh": null,
+      "videoId": null,
+      "nowtvUrl": null,
+      "durationSeconds": null,
+      "publishedAt": null,
+      "youtube": [
+        {
+          "id": "NPSO4CUAlII",
+          "title": null,
+          "titleHidden": true,
+          "channel": "CBS Sports Golazo",
+          "durationSeconds": 568.0
         }
       ],
       "upcoming": false
