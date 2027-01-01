@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T08:00:50Z",
+  "generatedAt": "2027-01-01T20:46:58Z",
   "areas": [
     {
       "key": "england",
@@ -18,24 +18,6 @@
     {
       "area": "england",
       "league": "英超",
-      "date": "2027-01-01",
-      "kickoff": "2027-01-02T04:00:00+08:00",
-      "home": "Leeds United",
-      "away": "Everton",
-      "homeZh": "Leeds United",
-      "awayZh": "Everton",
-      "titleZh": null,
-      "videoId": null,
-      "nowtvUrl": null,
-      "durationSeconds": null,
-      "publishedAt": null,
-      "youtube": [],
-      "upcoming": true,
-      "id": "schedule-24"
-    },
-    {
-      "area": "england",
-      "league": "英超",
       "date": "2027-01-02",
       "kickoff": "2027-01-02T20:30:00+08:00",
       "home": "Brighton & Hove Albion",
@@ -49,7 +31,7 @@
       "publishedAt": null,
       "youtube": [],
       "upcoming": true,
-      "id": "schedule-25"
+      "id": "schedule-24"
     },
     {
       "area": "england",
@@ -67,7 +49,7 @@
       "publishedAt": null,
       "youtube": [],
       "upcoming": true,
-      "id": "schedule-27"
+      "id": "schedule-26"
     },
     {
       "area": "england",
@@ -85,7 +67,7 @@
       "publishedAt": null,
       "youtube": [],
       "upcoming": true,
-      "id": "schedule-26"
+      "id": "schedule-25"
     },
     {
       "area": "england",
@@ -103,7 +85,7 @@
       "publishedAt": null,
       "youtube": [],
       "upcoming": true,
-      "id": "schedule-29"
+      "id": "schedule-28"
     },
     {
       "area": "england",
@@ -121,7 +103,7 @@
       "publishedAt": null,
       "youtube": [],
       "upcoming": true,
-      "id": "schedule-30"
+      "id": "schedule-29"
     },
     {
       "area": "england",
@@ -139,7 +121,7 @@
       "publishedAt": null,
       "youtube": [],
       "upcoming": true,
-      "id": "schedule-28"
+      "id": "schedule-27"
     },
     {
       "area": "england",
@@ -157,7 +139,7 @@
       "publishedAt": null,
       "youtube": [],
       "upcoming": true,
-      "id": "schedule-31"
+      "id": "schedule-30"
     },
     {
       "area": "england",
@@ -175,7 +157,7 @@
       "publishedAt": null,
       "youtube": [],
       "upcoming": true,
-      "id": "schedule-32"
+      "id": "schedule-31"
     },
     {
       "area": "england",
@@ -193,7 +175,7 @@
       "publishedAt": null,
       "youtube": [],
       "upcoming": true,
-      "id": "schedule-33"
+      "id": "schedule-32"
     },
     {
       "area": "england",
@@ -211,7 +193,7 @@
       "publishedAt": null,
       "youtube": [],
       "upcoming": true,
-      "id": "schedule-34"
+      "id": "schedule-33"
     },
     {
       "area": "england",
@@ -229,7 +211,7 @@
       "publishedAt": null,
       "youtube": [],
       "upcoming": true,
-      "id": "schedule-35"
+      "id": "schedule-34"
     },
     {
       "area": "england",
@@ -247,7 +229,7 @@
       "publishedAt": null,
       "youtube": [],
       "upcoming": true,
-      "id": "schedule-37"
+      "id": "schedule-36"
     },
     {
       "area": "england",
@@ -265,7 +247,7 @@
       "publishedAt": null,
       "youtube": [],
       "upcoming": true,
-      "id": "schedule-36"
+      "id": "schedule-35"
     },
     {
       "area": "england",
@@ -283,7 +265,7 @@
       "publishedAt": null,
       "youtube": [],
       "upcoming": true,
-      "id": "schedule-38"
+      "id": "schedule-37"
     },
     {
       "area": "england",
@@ -301,7 +283,7 @@
       "publishedAt": null,
       "youtube": [],
       "upcoming": true,
-      "id": "schedule-40"
+      "id": "schedule-39"
     },
     {
       "area": "england",
@@ -319,7 +301,7 @@
       "publishedAt": null,
       "youtube": [],
       "upcoming": true,
-      "id": "schedule-39"
+      "id": "schedule-38"
     },
     {
       "area": "england",
@@ -337,7 +319,7 @@
       "publishedAt": null,
       "youtube": [],
       "upcoming": true,
-      "id": "schedule-41"
+      "id": "schedule-40"
     },
     {
       "area": "england",
@@ -355,7 +337,7 @@
       "publishedAt": null,
       "youtube": [],
       "upcoming": true,
-      "id": "schedule-42"
+      "id": "schedule-41"
     },
     {
       "area": "england",
@@ -373,7 +355,7 @@
       "publishedAt": null,
       "youtube": [],
       "upcoming": true,
-      "id": "schedule-43"
+      "id": "schedule-42"
     },
     {
       "area": "england",
@@ -397,6 +379,13 @@
           "durationSeconds": 688.0
         },
         {
+          "id": "HwvASYin73Q",
+          "title": null,
+          "titleHidden": true,
+          "channel": "NBC Sports",
+          "durationSeconds": 88.0
+        },
+        {
           "id": "ggVLpy1tyGs",
           "title": null,
           "titleHidden": true,
@@ -405,39 +394,6 @@
         }
       ],
       "id": "nowtv-202612072186976-0",
-      "upcoming": false,
-      "kickoff": "2026-12-31T03:30:00+08:00"
-    },
-    {
-      "area": "england",
-      "league": "英超",
-      "date": "2026-12-31",
-      "home": "Crystal Palace",
-      "away": "Bournemouth",
-      "homeZh": "Crystal Palace",
-      "awayZh": "Bournemouth",
-      "titleZh": "【英超】水晶宮VS般尼茅夫",
-      "videoId": "202612072186975",
-      "nowtvUrl": "https://sports.now.com/home/video#tvVideoId=202612072186975&type=england",
-      "durationSeconds": 180,
-      "publishedAt": "2026-12-31T00:00:00+08:00",
-      "youtube": [
-        {
-          "id": "CQe-mOrOD_8",
-          "title": "Crystal Palace v. Bournemouth | PREMIER LEAGUE HIGHLIGHTS | 12/30/2026",
-          "titleHidden": false,
-          "channel": "NBC Sports",
-          "durationSeconds": 637.0
-        },
-        {
-          "id": "QvN09HbMN3g",
-          "title": null,
-          "titleHidden": true,
-          "channel": "Telemundo Deportes",
-          "durationSeconds": 897.0
-        }
-      ],
-      "id": "nowtv-202612072186975-1",
       "upcoming": false,
       "kickoff": "2026-12-31T03:30:00+08:00"
     },
@@ -470,7 +426,47 @@
           "durationSeconds": 885.0
         }
       ],
-      "id": "nowtv-202612072186977-2",
+      "id": "nowtv-202612072186977-1",
+      "upcoming": false,
+      "kickoff": "2026-12-31T03:30:00+08:00"
+    },
+    {
+      "area": "england",
+      "league": "英超",
+      "date": "2026-12-31",
+      "home": "Crystal Palace",
+      "away": "Bournemouth",
+      "homeZh": "Crystal Palace",
+      "awayZh": "Bournemouth",
+      "titleZh": "【英超】水晶宮VS般尼茅夫",
+      "videoId": "202612072186975",
+      "nowtvUrl": "https://sports.now.com/home/video#tvVideoId=202612072186975&type=england",
+      "durationSeconds": 180,
+      "publishedAt": "2026-12-31T00:00:00+08:00",
+      "youtube": [
+        {
+          "id": "CQe-mOrOD_8",
+          "title": "Crystal Palace v. Bournemouth | PREMIER LEAGUE HIGHLIGHTS | 12/30/2026",
+          "titleHidden": false,
+          "channel": "NBC Sports",
+          "durationSeconds": 637.0
+        },
+        {
+          "id": "QvN09HbMN3g",
+          "title": null,
+          "titleHidden": true,
+          "channel": "Telemundo Deportes",
+          "durationSeconds": 897.0
+        },
+        {
+          "id": "7Qt3LMq7tRE",
+          "title": "Premier League - Crystal Palace vs Bournemouth | FC27",
+          "titleHidden": false,
+          "channel": "PALMA Sport",
+          "durationSeconds": 1330.0
+        }
+      ],
+      "id": "nowtv-202612072186975-2",
       "upcoming": false,
       "kickoff": "2026-12-31T03:30:00+08:00"
     },
@@ -581,13 +577,6 @@
           "titleHidden": true,
           "channel": "Telemundo Deportes",
           "durationSeconds": 863.0
-        },
-        {
-          "id": "AOgDkZG3A2M",
-          "title": null,
-          "titleHidden": true,
-          "channel": "Footballia",
-          "durationSeconds": 321.0
         }
       ],
       "id": "nowtv-202612072186973-5",
@@ -795,18 +784,18 @@
           "durationSeconds": 726.0
         },
         {
-          "id": "45yLdjmMyCI",
-          "title": "Newcastle United v. Nottingham Forest | PREMIER LEAGUE HIGHLIGHTS | 12/30/2026",
-          "titleHidden": false,
-          "channel": "NBC Sports",
-          "durationSeconds": 688.0
-        },
-        {
           "id": "T9Q7ytFA5h8",
           "title": "Manchester United F.C. v. Nottingham Forest F.C. | PREMIER LEAGUE HIGHLIGHTS | 12/27/26 | USA SPORTS",
           "titleHidden": false,
           "channel": "USA Sports",
           "durationSeconds": 577.0
+        },
+        {
+          "id": "p7z4EMVZOc4",
+          "title": null,
+          "titleHidden": true,
+          "channel": "King Swagg Studioz",
+          "durationSeconds": 613.0
         }
       ],
       "id": "nowtv-202612072186963-11",
@@ -814,7 +803,7 @@
       "kickoff": "2026-12-28T00:30:00+08:00"
     },
     {
-      "id": "cup-carabao-cup-23",
+      "id": "cup-carabao-cup-16",
       "cup": "carabao-cup",
       "area": null,
       "league": "聯賽盃",
@@ -841,34 +830,7 @@
       "upcoming": false
     },
     {
-      "id": "cup-carabao-cup-18",
-      "cup": "carabao-cup",
-      "area": null,
-      "league": "聯賽盃",
-      "date": "2026-12-16",
-      "kickoff": null,
-      "home": "Crystal Palace",
-      "away": "Sunderland",
-      "homeZh": null,
-      "awayZh": null,
-      "titleZh": null,
-      "videoId": null,
-      "nowtvUrl": null,
-      "durationSeconds": null,
-      "publishedAt": null,
-      "youtube": [
-        {
-          "id": "46NdENS8BRE",
-          "title": null,
-          "titleHidden": true,
-          "channel": "CBS Sports Golazo",
-          "durationSeconds": 522.0
-        }
-      ],
-      "upcoming": false
-    },
-    {
-      "id": "cup-carabao-cup-19",
+      "id": "cup-carabao-cup-14",
       "cup": "carabao-cup",
       "area": null,
       "league": "聯賽盃",
@@ -895,14 +857,14 @@
       "upcoming": false
     },
     {
-      "id": "cup-carabao-cup-20",
+      "id": "cup-carabao-cup-15",
       "cup": "carabao-cup",
       "area": null,
       "league": "聯賽盃",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "kickoff": null,
-      "home": "Manchester City",
-      "away": "Bradford City",
+      "home": "Crystal Palace",
+      "away": "Sunderland",
       "homeZh": null,
       "awayZh": null,
       "titleZh": null,
@@ -912,11 +874,11 @@
       "publishedAt": null,
       "youtube": [
         {
-          "id": "MdibV7KowEs",
+          "id": "46NdENS8BRE",
           "title": null,
           "titleHidden": true,
           "channel": "CBS Sports Golazo",
-          "durationSeconds": 508.0
+          "durationSeconds": 522.0
         }
       ],
       "upcoming": false
@@ -950,11 +912,11 @@
           "durationSeconds": 928.0
         },
         {
-          "id": "VAp9hlfEEEI",
-          "title": null,
-          "titleHidden": true,
-          "channel": "GBZZI FOOTBALL",
-          "durationSeconds": 28.0
+          "id": "O2tA8m-xY_0",
+          "title": "Arsenal vs. Real Madrid",
+          "titleHidden": false,
+          "channel": "Paramount Plus",
+          "durationSeconds": 5902.0
         }
       ],
       "id": "nowtv-202611172181822-12",
@@ -989,11 +951,11 @@
           "durationSeconds": 863.0
         },
         {
-          "id": "4y_a4XH1BQ8",
-          "title": "Liverpool vs Porto Highlights | UEFA Champions League 2026/27",
-          "titleHidden": false,
-          "channel": "Nexus Football",
-          "durationSeconds": 152.0
+          "id": "JgkFTnIcsmw",
+          "title": null,
+          "titleHidden": true,
+          "channel": "Liverpool FC",
+          "durationSeconds": 2676.0
         }
       ],
       "id": "nowtv-202611172181821-13",
@@ -1124,18 +1086,18 @@
           "durationSeconds": 542.0
         },
         {
-          "id": "lQr451hXJLY",
-          "title": "AFTERMOVIE | ŠK Slovan Bratislava - FC Shakhtar Donetsk",
-          "titleHidden": false,
-          "channel": "ŠK Slovan Bratislava",
-          "durationSeconds": 120.0
-        },
-        {
           "id": "EFnHS73uV8o",
           "title": "SUPER EXTENDED HIGHLIGHTS - S. Bratislava vs Shakhtar | UEFA Champions League - Matchday 6 League",
           "titleHidden": false,
           "channel": "TUDN USA",
           "durationSeconds": 1503.0
+        },
+        {
+          "id": "iob1vOmP4XA",
+          "title": "HIGHLIGHTS - Slovan Bratislava vs Shakhtar Donetsk | UEFA Champions League - League Phase Matchda",
+          "titleHidden": false,
+          "channel": "TUDN USA",
+          "durationSeconds": 902.0
         }
       ],
       "id": "nowtv-202611172181815-17",
@@ -1336,18 +1298,45 @@
           "durationSeconds": 1093.0
         },
         {
-          "id": "QtH0a7Rd0HA",
-          "title": null,
-          "titleHidden": true,
-          "channel": "CBS Sports Golazo",
-          "durationSeconds": 600.0
+          "id": "LQB1Ctzrwsk",
+          "title": "HIGHLIGHTS - Barcelona vs Manchester City | UEFA Champions League - Matchday 6 League Phase 2026",
+          "titleHidden": false,
+          "channel": "TUDN USA",
+          "durationSeconds": 918.0
         }
       ],
       "id": "nowtv-202611172181808-23",
       "upcoming": false
     },
     {
-      "id": "cup-carabao-cup-21",
+      "id": "cup-carabao-cup-19",
+      "cup": "carabao-cup",
+      "area": null,
+      "league": "聯賽盃",
+      "date": "2026-10-27",
+      "kickoff": null,
+      "home": "Fleetwood Town",
+      "away": "Arsenal",
+      "homeZh": null,
+      "awayZh": null,
+      "titleZh": null,
+      "videoId": null,
+      "nowtvUrl": null,
+      "durationSeconds": null,
+      "publishedAt": null,
+      "youtube": [
+        {
+          "id": "NPSO4CUAlII",
+          "title": null,
+          "titleHidden": true,
+          "channel": "CBS Sports Golazo",
+          "durationSeconds": 568.0
+        }
+      ],
+      "upcoming": false
+    },
+    {
+      "id": "cup-carabao-cup-18",
       "cup": "carabao-cup",
       "area": null,
       "league": "聯賽盃",
@@ -1369,19 +1358,12 @@
           "titleHidden": false,
           "channel": "Official Brighton & Hove Albion FC",
           "durationSeconds": 622.0
-        },
-        {
-          "id": "1o6ZRPFaJvk",
-          "title": null,
-          "titleHidden": true,
-          "channel": "CBS Sports Golazo",
-          "durationSeconds": 566.0
         }
       ],
       "upcoming": false
     },
     {
-      "id": "cup-carabao-cup-22",
+      "id": "cup-carabao-cup-17",
       "cup": "carabao-cup",
       "area": null,
       "league": "聯賽盃",
@@ -1403,19 +1385,12 @@
           "titleHidden": true,
           "channel": "Liverpool FC",
           "durationSeconds": 829.0
-        },
-        {
-          "id": "73_ZMXBgbNs",
-          "title": null,
-          "titleHidden": true,
-          "channel": "Tottenham Hotspur",
-          "durationSeconds": 459.0
         }
       ],
       "upcoming": false
     },
     {
-      "id": "cup-fa-cup-2",
+      "id": "cup-fa-cup-4",
       "cup": "fa-cup",
       "area": null,
       "league": "足總盃",
@@ -1449,13 +1424,40 @@
       "upcoming": false
     },
     {
-      "id": "cup-fa-cup-1",
+      "id": "cup-fa-cup-5",
+      "cup": "fa-cup",
+      "area": null,
+      "league": "足總盃",
+      "date": "2026-05-16",
+      "kickoff": null,
+      "home": "FA",
+      "away": "Manchester City",
+      "homeZh": null,
+      "awayZh": null,
+      "titleZh": null,
+      "videoId": null,
+      "nowtvUrl": null,
+      "durationSeconds": null,
+      "publishedAt": null,
+      "youtube": [
+        {
+          "id": "aGgWVWj0GNI",
+          "title": "FA CUP FINAL 🏆 Chelsea vs. Manchester City | FA Cup Highlights | ESPN FC",
+          "titleHidden": false,
+          "channel": "ESPN FC",
+          "durationSeconds": 1009.0
+        }
+      ],
+      "upcoming": false
+    },
+    {
+      "id": "cup-fa-cup-2",
       "cup": "fa-cup",
       "area": null,
       "league": "足總盃",
       "date": "2026-04-05",
       "kickoff": null,
-      "home": "Man City",
+      "home": "Manchester City",
       "away": "Liverpool",
       "homeZh": null,
       "awayZh": null,
@@ -1483,14 +1485,14 @@
       "upcoming": false
     },
     {
-      "id": "cup-fa-cup-4",
+      "id": "cup-fa-cup-3",
       "cup": "fa-cup",
       "area": null,
       "league": "足總盃",
-      "date": "2026-02-15",
+      "date": "2026-04-05",
       "kickoff": null,
-      "home": "Liverpool",
-      "away": "Brighton and Hove Albion",
+      "home": "Southampton",
+      "away": "Arsenal",
       "homeZh": null,
       "awayZh": null,
       "titleZh": null,
@@ -1500,38 +1502,11 @@
       "publishedAt": null,
       "youtube": [
         {
-          "id": "RDLry7ST-4k",
+          "id": "f3T1AG1OayA",
           "title": null,
           "titleHidden": true,
           "channel": "The Emirates FA Cup",
-          "durationSeconds": 379.0
-        }
-      ],
-      "upcoming": false
-    },
-    {
-      "id": "cup-fa-cup-5",
-      "cup": "fa-cup",
-      "area": null,
-      "league": "足總盃",
-      "date": "2026-01-21",
-      "kickoff": null,
-      "home": "Manchester United",
-      "away": "Brighton and Hove Albion",
-      "homeZh": null,
-      "awayZh": null,
-      "titleZh": null,
-      "videoId": null,
-      "nowtvUrl": null,
-      "durationSeconds": null,
-      "publishedAt": null,
-      "youtube": [
-        {
-          "id": "NXhsRhi4fjo",
-          "title": "FULL MATCH | Manchester United v Brighton and Hove Albion | Third Round | Emirates FA Cup 2025-26",
-          "titleHidden": false,
-          "channel": "The Emirates FA Cup",
-          "durationSeconds": 5832.0
+          "durationSeconds": 376.0
         }
       ],
       "upcoming": false
@@ -1571,7 +1546,7 @@
       "upcoming": false
     },
     {
-      "id": "cup-fa-cup-3",
+      "id": "cup-fa-cup-1",
       "cup": "fa-cup",
       "area": null,
       "league": "足總盃",
